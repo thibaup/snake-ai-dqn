@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+
+# Generated models and training artifacts
+*.keras
+*.h5
+checkpoints/
+runs/
+logs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
